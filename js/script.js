@@ -120,6 +120,32 @@ document.addEventListener("DOMContentLoaded", function () {
             .catch(error => console.error(error));
     }
 
+    
+    // PIE' DI PAGINA COMUNE
+    const contenitoreContenuto =
+        document.getElementById("contenuto");
+
+    if (
+        contenitoreContenuto &&
+        !document.getElementById("footer-comune")
+    ) {
+        fetch("/footer.html")
+            .then(response => {
+                if (!response.ok) {
+                    throw new Error(
+                        "Errore nel caricamento del piè di pagina"
+                    );
+                }
+                return response.text();
+            })
+            .then(footer => {
+                contenitoreContenuto.insertAdjacentHTML(
+                    "afterend",
+                    footer
+                );
+            })
+            .catch(error => console.error(error));
+    }
 
     // DATA E ORA
     function aggiornaDataOra() {
