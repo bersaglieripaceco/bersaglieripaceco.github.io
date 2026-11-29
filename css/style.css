@@ -883,12 +883,13 @@ p {
 
 .footer-copyright {
     margin-top: 15px;
-    padding-top: 10px;
-    border-top: 1px solid #cccccc;
+    padding: 12px;
+    background-color: #C89B3C;
+    color: #FFFFFF;
     text-align: center;
-    font-size: 12px;
-    color: #666666;
+    font-size: 13px;
 }
+
 
 /* VISUALIZZAZIONE SU TELEFONI */
 
