@@ -1003,3 +1003,92 @@ p {
     }
 
 }
+
+
+/* ==========================================
+   MENU HAMBURGER PER SMARTPHONE
+   ========================================== */
+
+/* Pulsante hamburger: nascosto sui computer */
+
+.menu-hamburger {
+    display: none;
+    border: none;
+    background-color: #C89B3C;
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 12px 16px;
+    cursor: pointer;
+}
+
+/* Pulsanti delle frecce dei sottomenu */
+
+.menu-toggle-sottomenu {
+    display: none;
+    border: none;
+    background: transparent;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
+/* Smartphone */
+
+@media screen and (max-width: 600px) {
+
+    #menu {
+        display: block;
+        width: 100%;
+    }
+
+    .menu-hamburger {
+        display: block;
+        width: 100%;
+        text-align: left;
+    }
+
+    #menu > ul {
+        display: none !important;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #menu.menu-aperto > ul {
+        display: flex !important;
+    }
+
+    #menu ul li {
+        display: flex;
+        flex-wrap: wrap;
+        width: 100%;
+        position: relative;
+    }
+
+    #menu ul li > a {
+        flex: 1;
+    }
+
+    .menu-toggle-sottomenu {
+        display: block;
+    }
+
+    #menu ul li > ul {
+        display: none !important;
+        position: static !important;
+        width: 100%;
+        flex-basis: 100%;
+        box-shadow: none;
+    }
+
+    #menu ul li.sottomenu-aperto > ul {
+        display: block !important;
+    }
+
+    #menu ul li > ul li {
+        width: 100%;
+    }
+
+}
+
