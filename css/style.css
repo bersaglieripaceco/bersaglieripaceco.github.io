@@ -897,3 +897,108 @@ p {
         grid-template-columns: 1fr;
     }
 }
+
+/* ==================================================
+   MIGLIORAMENTO RESPONSIVE
+   BERSAGLIERI PACECO
+   ================================================== */
+
+/* EVITA CHE I CONTENUTI ESCANO DALLO SCHERMO */
+
+#contenuto,
+#sinistra,
+#centrale,
+#destra {
+    min-width: 0;
+}
+
+/* IMMAGINI ADATTABILI */
+
+#centrale img,
+#sinistra img,
+#destra img,
+#footer-comune img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* VIDEO E CONTENUTI MULTIMEDIALI */
+
+#centrale video,
+#centrale iframe {
+    max-width: 100%;
+}
+
+/* TESTI E COLLEGAMENTI LUNGHI */
+
+#centrale,
+#sinistra,
+#destra {
+    overflow-wrap: break-word;
+}
+
+/* TABLET E SMARTPHONE */
+
+@media screen and (max-width: 992px) {
+
+    #contenuto {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    #sinistra,
+    #centrale,
+    #destra {
+        width: 100%;
+    }
+
+}
+
+/* SMARTPHONE */
+
+@media screen and (max-width: 600px) {
+
+    #contenitore {
+        width: 100%;
+        margin: 0 auto;
+    }
+
+    #contenuto {
+        padding: 10px;
+        gap: 12px;
+    }
+
+    #centrale {
+        padding: 12px;
+    }
+
+    #menu a {
+        padding: 12px 10px;
+        font-size: 14px;
+    }
+
+    #menu > ul > li {
+        width: 100%;
+    }
+
+    #menu .submenu {
+        position: static;
+        width: 100%;
+    }
+
+    #menu .submenu .dropdown-submenu > .submenu {
+        position: static;
+        width: 100%;
+    }
+
+    .foto-articolo {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        margin: 0 auto 15px;
+    }
+
+}
