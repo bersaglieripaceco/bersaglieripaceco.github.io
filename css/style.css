@@ -845,3 +845,55 @@ p {
     margin: 5px 0;
     text-align: center;
 }
+
+
+/* =====================================
+   PIE' DI PAGINA COMUNE
+   BERSAGLIERI PACECO
+   ===================================== */
+
+#footer-comune {
+    width: 95%;
+    max-width: 1600px;
+    box-sizing: border-box;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.10);
+}
+
+.celle-footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.celle-footer .cella-laterale {
+    width: 100%;
+    margin: 0;
+    min-height: 100px;
+}
+
+.celle-footer h3 {
+    margin-top: 5px;
+    font-size: 16px;
+    color: #333333;
+}
+
+.footer-copyright {
+    margin-top: 15px;
+    padding-top: 10px;
+    border-top: 1px solid #cccccc;
+    text-align: center;
+    font-size: 12px;
+    color: #666666;
+}
+
+/* VISUALIZZAZIONE SU TELEFONI */
+
+@media (max-width: 700px) {
+    .celle-footer {
+        grid-template-columns: 1fr;
+    }
+}
