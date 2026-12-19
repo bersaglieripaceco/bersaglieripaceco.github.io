@@ -1133,7 +1133,7 @@ p {
    BIOGRAFIE
    ===================================== */
 
-#centrale .biografia .biografia-foto {
+#centrale .foto-testo {
     float: left;
     width: 320px;
     max-width: 40%;
@@ -1142,10 +1142,8 @@ p {
     display: block;
 }
 
-/* VISUALIZZAZIONE SU CELLULARI */
 @media screen and (max-width: 600px) {
-
-    #centrale .biografia .biografia-foto {
+    #centrale .foto-testo {
         float: none;
         display: block;
         width: 100%;
@@ -1153,5 +1151,4 @@ p {
         height: auto;
         margin: 0 auto 20px auto;
     }
-
 }
