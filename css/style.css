@@ -1127,3 +1127,31 @@ p {
 
 }
 
+
+/* =====================================
+   FOTOGRAFIE AFFIANCATE AL TESTO
+   BIOGRAFIE
+   ===================================== */
+
+#centrale .biografia .biografia-foto {
+    float: left;
+    width: 320px;
+    max-width: 40%;
+    height: auto;
+    margin: 0 20px 15px 0;
+    display: block;
+}
+
+/* VISUALIZZAZIONE SU CELLULARI */
+@media screen and (max-width: 600px) {
+
+    #centrale .biografia .biografia-foto {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 320px;
+        height: auto;
+        margin: 0 auto 20px auto;
+    }
+
+}
