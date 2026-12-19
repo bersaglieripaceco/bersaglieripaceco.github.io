@@ -316,38 +316,38 @@ document.addEventListener("DOMContentLoaded", function () {
     // PIE' DI PAGINA COMUNE
     // ==========================================
 
-    const contenitoreContenuto =
-        document.getElementById("contenuto");
+ const contenitoreContenuto =
+    document.getElementById("contenuto");
 
-    if (
-        contenitoreContenuto &&
-        !document.getElementById("footer-comune")
-    ) {
+if (
+    contenitoreContenuto &&
+    !document.getElementById("footer-comune")
+) {
 
-        fetch("/footer.html")
+    fetch("/footer.html")
 
-            .then(response => {
+        .then(response => {
 
-                if (!response.ok) {
-                    throw new Error(
-                        "Errore nel caricamento del piè di pagina"
-                    );
-                }
-
-                return response.text();
-            })
-
-            .then(footer => {
-
-                contenitoreContenuto.insertAdjacentHTML(
-                    "afterend",
-                    footer
+            if (!response.ok) {
+                throw new Error(
+                    "Errore nel caricamento del piè di pagina"
                 );
+            }
 
-            })
+            return response.text();
+        })
 
-            .catch(error => console.error(error));
-    }
+        .then(footer => {
+
+            contenitoreContenuto.insertAdjacentHTML(
+                "afterend",
+                footer
+            );
+
+        })
+
+        .catch(error => console.error(error));
+}
 
 
     // ==========================================
