@@ -9,7 +9,7 @@
     <title>Pagina modello - Bersaglieri Paceco</title>
 
     <meta name="description"
-        content="Pagina modello del sito Bersaglieri Paceco">
+          content="Sito Ufficiale dell'Associazione Nazionale Bersaglieri - Sezione di Paceco">
 
     <link rel="stylesheet" href="/css/style.css">
 </head>
@@ -18,30 +18,75 @@
 
 <div id="contenitore">
 
-    <!-- TESTATA -->
+    <!-- =================================
+         TESTATA COMUNE
+         ================================= -->
+
     <header id="header">
         <img src="/Immagini/Testata.png"
              alt="Associazione Nazionale Bersaglieri - Sezione di Paceco">
     </header>
 
-    <!-- MENU COMUNE -->
+
+    <!-- =================================
+         MENU COMUNE
+         ================================= -->
+
     <div id="menu-comune"></div>
 
-    <!-- CONTENUTO PRINCIPALE -->
+
+    <!-- =================================
+         CONTENUTO PRINCIPALE
+         ================================= -->
+
     <section id="contenuto">
 
-        <!-- COLONNA CENTRALE: INSERIRE QUI I CONTENUTI DELLA PAGINA -->
+        <!--
+        LE COLONNE LATERALI SINISTRA E DESTRA
+        VENGONO CARICATE AUTOMATICAMENTE
+        DAL FILE colonne.html
+        -->
 
         <main id="centrale">
 
-            <!--
-            INSERIRE QUI:
-            - Titoli
-            - Testi
-            - Fotografie
-            - Documenti
-            - Collegamenti
-            -->
+            <article>
+
+                <!-- TITOLO DELLA PAGINA -->
+                <h1>Titolo della pagina</h1>
+
+
+                <!-- SOTTOTITOLO -->
+                <h2>Sottotitolo</h2>
+
+
+                <!--
+                INSERIRE QUI IL CONTENUTO:
+
+                - Testi e paragrafi
+                - Fotografie
+                - Documenti PDF
+                - Collegamenti
+                - Video
+
+                Per le fotografie affiancate al testo
+                utilizzare la classe foto-testo,
+                dopo aver predisposto la relativa regola CSS.
+                -->
+
+                <!-- ESEMPIO FOTOGRAFIA:
+
+                <img class="foto-testo"
+                     src="/Immagini/Nome_Fotografia.jpg"
+                     alt="Descrizione della fotografia">
+
+                <p>
+                    Inserire qui il testo da affiancare
+                    alla fotografia.
+                </p>
+
+                -->
+
+            </article>
 
         </main>
 
@@ -49,9 +94,14 @@
 
 </div>
 
-<!-- SCRIPT COMUNE -->
+
+<!-- =================================
+     SCRIPT COMUNE
+     MENU, COLONNE, FOOTER,
+     STATISTICHE E DATA/ORA
+     ================================= -->
+
 <script src="/js/script.js"></script>
 
 </body>
 </html>
-
