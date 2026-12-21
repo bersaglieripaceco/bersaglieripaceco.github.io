@@ -1152,3 +1152,15 @@ p {
         margin: 0 auto 20px auto;
     }
 }
+
+/* Bordi finissimi tabella Raduni Nazionali */
+.tabella-raduni {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabella-raduni th,
+.tabella-raduni td {
+    border: 1px solid #dddddd;
+    padding: 8px;
+}
